@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscrição | Programa Trilhas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="pagina">
+
+        <section class="formulario">
+
+            <div class="cabecalho">
+                <span class="identificador">PROGRAMA TRILHAS</span>
+                <h1>Vamos começar?</h1>
+                <p class="descricao">
+                    Preencha suas informações e dê o primeiro passo
+                    rumo a novas oportunidades.
+                </p>
+            </div>
+
+            <h2>Dados pessoais</h2>
+
+            <form id="formulario">
+
+                <div class="campo">
+                    <label for="nome">Nome completo</label>
+                    <input type="text" id="nome" placeholder="Ex.: Jany Erica">
+                    <small class="erro"></small>
+                </div>
+
+                <div class="campo">
+                    <label for="nascimento">Data de nascimento</label>
+                    <input type="date" id="nascimento">
+                    <small class="erro"></small>
+                </div>
+
+                <div class="campo">
+                    <label for="cpf">CPF</label>
+                    <input type="text" id="cpf" placeholder="000.000.000-00">
+                    <small class="erro"></small>
+                </div>
+
+                <div class="campo">
+                    <label for="sexo">Sexo</label>
+                    <select id="sexo">
+                        <option value="">Selecione</option>
+                        <option value="feminino">Feminino</option>
+                        <option value="masculino">Masculino</option>
+                        <option value="outro">Outro</option>
+                    </select>
+                    <small class="erro"></small>
+                </div>
+
+                <div class="campo">
+                    <label for="email">E-mail</label>
+                    <input type="text" id="email" placeholder="seuemail@exemplo.com">
+                    <small class="erro"></small>
+                </div>
+
+                <div class="campo">
+                    <label for="telefone">Telefone</label>
+                    <input type="tel" id="telefone" placeholder="(00) 00000-0000">
+                    <small class="erro"></small>
+                </div>
+
+                <div class="termos">
+                    <input type="checkbox" id="aceite">
+                    <label for="aceite">
+                        Declaro que li e concordo com os
+                        <a href="#">Termos e Condições</a> e com a
+                        <a href="#">Política de Privacidade</a>.
+                    </label>
+                </div>
+
+                <div class="botoes">
+                    <button type="reset" class="cancelar">Cancelar</button>
+                    <button type="submit" class="enviar">Finalizar inscrição</button>
+                </div>
+
+            </form>
+        </section>
+
+        <section class="painel-lateral">
+
+            <div class="texto-painel">
+                <span class="etiqueta">NOVOS CAMINHOS, NOVAS CONQUISTAS</span>
+                <h2>O próximo capítulo da sua história começa aqui.</h2>
+                <p>
+                    Invista no seu aprendizado, descubra possibilidades
+                    e construa um futuro cheio de realizações.
+                </p>
+            </div>
+
+            <div class="ilustracao">
+                <div class="cartao">
+                    <div class="circulo">✓</div>
+                    <div class="linha"></div>
+                    <div class="linha curta"></div>
+                    <div class="circulo">✓</div>
+                    <div class="linha"></div>
+                    <div class="linha curta"></div>
+                </div>
+
+                <div class="livro livro-um"></div>
+                <div class="livro livro-dois"></div>
+                <div class="detalhe detalhe-um"></div>
+                <div class="detalhe detalhe-dois"></div>
+            </div>
+
+            <div class="frase-final">
+                <span>✦</span> Aprender transforma possibilidades em conquistas.
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
